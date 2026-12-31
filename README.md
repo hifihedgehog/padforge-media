@@ -10,3 +10,5 @@ The large film files of [padforge.org](https://padforge.org). The site plays the
 | [film/padforge-embedded-christmas.mp4](https://hifihedgehog.github.io/padforge-media/film/padforge-embedded-christmas.mp4) | PadForge Embedded, the Christmas cut, 0:58 |
 
 The [press page](https://padforge.org/press/#film) has the credits, the narrated films with captions and transcripts, and the upright and square versions.
+
+The [releases](https://github.com/hifihedgehog/padforge-media/releases) hold the papers of [PadForge Education](https://padforge.org/education/) as ZIP files, one for each group of grades.
